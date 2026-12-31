@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chathurya K. | Java Developer and AI/ML Learner</title>
+<meta name="claude:search" content="White, green and blue developer portfolio of Chathurya K., a computer science student and Java developer. Shows projects, skills, leadership, education and a contact form, with an animated terminal.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--card:#f5faf9;--line:#d3e6e2;--ink:#10232e;--soft:#475e69;--p:#0f8a5f;--b:#1463c4;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4rem)}
+body{background:var(--bg);color:var(--ink);font:1rem/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.6rem,7vw,4.5rem)}h2{font-size:2rem;margin-bottom:1.25rem}h3{font-size:1.2rem;margin-bottom:.4rem}
+nav{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:1.25rem;padding:.8rem 1.25rem;overflow-x:auto;z-index:2;white-space:nowrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:3}
+nav a{color:var(--soft);text-decoration:none}
+main{max-width:68rem;margin:auto;padding:0 1.25rem}
+section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+a{color:var(--b)}:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.soft,.card p,.card li{color:var(--soft)}
+.hero{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));align-items:center;background:radial-gradient(circle at 85% 30%,#0f8a5f24,transparent 55%)}
+.row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{padding:.65rem 1.1rem;border-radius:.5rem;border:1px solid var(--p);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{color:#fff;background:linear-gradient(100deg,#0b7a53,#1463c4);border-color:transparent}
+.term{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1.25rem;font:.95rem/2 ui-monospace,monospace;min-height:12rem;box-shadow:0 12px 40px #1463c426;color:#0b6b49;white-space:pre-wrap}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1.3rem}
+.card ul{padding-left:1.1rem;margin:.6rem 0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}
+.tags span{border:1px solid var(--line);border-radius:1rem;padding:.15rem .7rem;font-size:.85rem}
+input,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:.5rem;color:var(--ink);font:inherit;padding:.7rem;margin-bottom:.7rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<main>
+<section class="hero">
+<div>
+<h1>Hey, I’m Chathurya.</h1>
+<h3 style="margin-top:1rem">Developer. Problem Solver. Aspiring AI/ML Engineer.</h3>
+<p class="soft">Exploring the intersection of software engineering, intelligent systems and innovation.</p>
+<div class="row" id="links"><a class="btn main" href="#projects">Explore My Projects</a><a class="btn" href="#contact">Let’s Connect</a></div>
+</div>
+<pre class="term" id="term" aria-label="Initializing curiosity, building projects, exploring AI and ML, always learning"></pre>
+</section>
+<section id="about"><h2>Beyond the Code</h2>
+<p>I’m a Computer Science student passionate about software development, artificial intelligence, machine learning and problem-solving. I explore programming, strengthen my data structures and algorithms foundations, and build practical applications.</p>
+<p class="soft" style="margin-top:1rem">Beyond coding, I head my college’s Programmers Club, edit its technical magazine and serve as a GeeksforGeeks Campus Mantri. I believe in learning continuously, experimenting and creating technology that makes a difference.</p></section>
+<section id="skills"><h2>Technical Skills</h2><div class="grid" id="sk"></div></section>
+<section id="projects"><h2>Things I’ve Built</h2><div class="grid" id="pr"></div></section>
+<section id="leadership"><h2>Leadership, Community &amp; Achievements</h2><div class="grid" id="le"></div></section>
+<section id="education"><h2>Education</h2><div class="card"><h3>B.Tech, Computer Science and Engineering</h3><p>Srinivasa Ramanujan Institute of Technology, 2024 to 2028 (expected)<br>CGPA 8.5 as of 4th semester<br>Certification: AI Fundamentals, Anthropic</p></div></section>
+<section><h2>Always Learning, Always Building</h2><div class="tags" id="ex"></div></section>
+<section id="contact"><h2>Let’s Connect</h2>
+<p class="soft" style="margin-bottom:1.25rem">Have an idea, opportunity or project in mind? Let’s build something meaningful together.</p>
+<input id="n" aria-label="Name" placeholder="Name"><input id="e" type="email" aria-label="Email" placeholder="Your email"><input id="s" aria-label="Subject" placeholder="Subject"><textarea id="m" rows="5" aria-label="Message" placeholder="Message"></textarea>
+<a class="btn main" id="send" href="mailto:chathurya128@gmail.com">Open in email app</a></section>
+</main>
+<script>
+// Edit your content here
+const D={
+links:{Email:"mailto:chathurya128@gmail.com",GitHub:"https://github.com/Chathurya-7",LinkedIn:"https://www.linkedin.com/in/chathurya-kakarla-ba70043a8",Resume:""},
+skills:{"☕ Programming":"Java,C,Python","🧩 Core computer science":"OOP,Data Structures and Algorithms,Recursion,Searching and Sorting,Backtracking,Problem Solving","🗄️ Database":"SQL,MySQL","🌐 Web":"HTML,CSS,JavaScript","🤖 AI/ML":"AI fundamentals,ML fundamentals,Prompt Engineering,AI Tools,Python for AI/ML","🛠️ Tools":"Git,GitHub,VS Code,Eclipse,MySQL Workbench"},
+projects:[
+{t:"Banking Management System",d:"A Java banking application with transaction validation and custom exceptions.",w:"Handles everyday account operations while rejecting invalid transactions.",f:["Deposit, withdraw and transfer","Balance check","Transaction limit validation"],s:"Java,OOP,Collections,Exception Handling"},
+{t:"Smart Bank: C to Java",d:"A banking application that traces my progression from C programming to Java development.",w:"Practises banking logic while strengthening programming fundamentals.",f:[],s:"C,Java"},
+{t:"Restaurant Table Booking System",d:"A reservation system built as a mini project.",w:"Keeps track of bookings and table availability.",f:["Table bookings","Customer details","Availability"],s:"Java,H2 Database"},
+{t:"Email Scheduler",d:"An application to prepare emails and schedule them for a chosen date and time.",w:"Removes the need to remember to send a message later.",f:[],s:""}],
+lead:[
+["Programmers Club Head","SRIT, October 2026 to present","Leading the club’s coding community: collaborative learning, technical activities and a culture of building."],
+["GeeksforGeeks Campus Mantri","GeeksforGeeks, 2026","Promoting technical learning, sharing programming resources and connecting students with the developer community."],
+["Technical Magazine Editor and Coordinator","SRIT, March 2026 to present","Editing and coordinating the college’s technical magazine."]],
+exploring:"Advanced Java,Python,AI and Machine Learning,Data Structures and Algorithms,SQL and databases,Full-stack development,Generative AI and prompt engineering"};
+const $=i=>document.getElementById(i),tags=s=>`<div class="tags">${s.split(",").filter(Boolean).map(x=>`<span>${x}</span>`).join("")}</div>`;
+for(const[k,u]of Object.entries(D.links))if(u)$("links").insertAdjacentHTML("beforeend",`<a class="btn" href="${u}" target="_blank" rel="noopener">${k}</a>`);
+$("sk").innerHTML=Object.entries(D.skills).map(([k,v])=>`<div class="card"><h3>${k}</h3>${tags(v)}</div>`).join("");
+$("pr").innerHTML=D.projects.map(p=>`<article class="card"><h3>${p.t}</h3><p>${p.d}</p><p style="margin-top:.6rem"><b>Problem:</b> ${p.w}</p>${p.f.length?`<ul>${p.f.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}${tags(p.s)}${p.repo?`<a href="${p.repo}" target="_blank" rel="noopener">View code</a>`:""} ${p.demo?`<a href="${p.demo}" target="_blank" rel="noopener">Live demo</a>`:""}</article>`).join("");
+$("le").innerHTML=D.lead.map(([t,o,d])=>`<div class="card" style="border-top:3px solid ${t.startsWith("Geeks")?"#2f8d46":"var(--p)"}"><h3>${t}</h3><p><b>${o}</b></p><p>${d}</p></div>`).join("");
+$("ex").outerHTML=tags(D.exploring);
+const text="> Initializing curiosity...\n> Building projects...\n> Exploring AI/ML...\n> Always learning.";
+let i=matchMedia("(prefers-reduced-motion:reduce)").matches?text.length:0;
+(function type(){$("term").textContent=text.slice(0,i);if(i++<text.length)setTimeout(type,45)})();
+document.addEventListener("input",()=>{const v=k=>$(k).value;$("send").href=`mailto:chathurya128@gmail.com?subject=${encodeURIComponent(v("s"))}&body=${encodeURIComponent(v("m")+"\n\n"+v("n")+"\n"+v("e"))}`});
+</script>
+</body>
+</html>
